@@ -1,0 +1,26 @@
+Thu âm hoặc tìm file rồi bỏ vào đúng thư mục này (a/them), đặt tên đúng như dưới (bỏ dấu phẩy), đuôi .mp3.
+Bài tự nhận file, không cần sửa gì.
+
+喝酒.mp3
+很棒.mp3
+大雨.mp3
+大鱼.mp3
+抬头.mp3
+很难.mp3
+白马.mp3
+很浪费.mp3
+汉语难吗.mp3
+看黑板.mp3
+喝咖啡.mp3
+很丰富.mp3
+大公寓.mp3
+爱屋及乌.mp3
+百闻不如一见.mp3
+国泰民安.mp3
+马到成功.mp3
+力不从心.mp3
+入乡随俗.mp3
+万事开头难.mp3
+在家靠父母出门靠朋友.mp3
+江山易改本性难移.mp3
+有福同享有难同当.mp3

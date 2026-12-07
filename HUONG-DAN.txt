@@ -1,0 +1,15 @@
+HỌC PHÁT ÂM 拼音 - Tiếng Trung Nhật Anh
+- Giải nén cả thư mục rồi bấm đúp index.html (nên dùng Chrome).
+- Chuyển trang: nút ◀ ▶ hoặc phím mũi tên. "Mục lục" để nhảy trang. "Bảng viết" để ghi, vẽ.
+- Trang luyện nghe: nút số + loa nghe từng câu; thanh dưới cùng nghe cả bài, tua, tạm dừng.
+- Âm thanh mẫu, vận mẫu đọc riêng: cắt từ video giáo viên bạn gửi.
+- Âm tiết, 4 thanh, chữ đơn: hskcourse.com/tool/pinyin-chart.html (dùng trong lớp; chưa có phép đăng công khai).
+- Từ và thành ngữ ở phần Luyện tập: ghép từ các âm tiết trên.
+- Vài âm trang trên không có (den, ei, tei) và 眼睛, 月亮: audio-cmn, người thu Chen Wang, CC BY-SA (github.com/hugolpz/audio-cmn).
+- Luyện 4 thanh, thanh nhẹ trang 1, thanh 3 + 3, er, 儿化, chữ 不: giáo trình 汉语听力教程1 (bài 1-5).
+- Từ phân biệt âm, thanh nhẹ trang 2 (một phần), bài nghe: file gốc.
+- Đáp án luyện nghe do máy dò từ file nghe, giáo viên nên nghe soát một lần.
+  Sai câu nào: bấm "Sửa đáp án", bấm đáp án đúng, bấm "Xong sửa" (lưu trên máy đang dùng).
+
+- Bản này: giữ nguyên bài giảng và gấu trúc đỏ, đổi hình minh hoạ (từ, khẩu hình, trò chơi, 4 chữ ma) sang tranh vẽ mới.
+- Truyện 诚实比什么都重要: chữ và pinyin theo file PDF, lời đọc cắt từ file nghe giáo viên gửi (cắt theo trang bằng máy, đã đối chiếu bằng nhận dạng giọng nói; giáo viên nên nghe soát một lần). Tranh minh hoạ vẽ riêng cho bài giảng.
